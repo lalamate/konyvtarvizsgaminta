@@ -1,0 +1,74 @@
+﻿<Window x:Class="konyvtarWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:konyvtarWPF"
+        mc:Ignorable="d"
+        Title="MainWindow" MinHeight="450" MinWidth="600">
+    <Grid>
+        <TabControl>
+
+            <TabItem Header="Könyvek">
+                <StackPanel Margin="10">
+                    <ComboBox Name="cbx_konyv" SelectionChanged="cbx_konyv_SelectionChanged"/>
+                    <TextBlock Text="Könyv címe"/>
+                    <TextBox Name="tb_cim"/>
+                    <TextBlock Text="Szerző"/>
+                    <TextBox Name="tb_szerzo"/>
+                    <TextBlock Text="Kiadás éve"/>
+                    <TextBox Name="tb_ev"/>
+                    <TextBlock Text="Oldalszám"/>
+                    <TextBox Name="tb_oldalszam"/>
+                    <TextBlock Text="Könyv ára"/>
+                    <TextBox Name="tb_ar"/>
+                    <TextBlock Text="Könyv leírás"/>
+                    <TextBox Name="tb_leiras"/>
+                    <TextBlock Text="Kategória"/>
+                    <TextBox Name="tb_kategoria"/>
+                </StackPanel>
+            </TabItem>
+
+            <TabItem Header="Keresés">
+                <StackPanel>
+                    <TextBox Name="tb_keres" Margin="5"/>
+                    <Button x:Name="BT_kereses" Content="Keres" Click="BT_kereses_Click" Margin="5" />
+                    <ListBox Name="lb" Margin="5"/>
+                </StackPanel>
+            </TabItem>
+
+            <TabItem Header="Új könyv">
+                <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="auto"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                </Grid.RowDefinitions>
+                <StackPanel Grid.Row="0">
+                    <TextBlock Text="Könyv címe"/>
+                    <TextBox Name="tb_ujcim" Margin="5"/>
+                    <TextBlock Text="Szerző"/>
+                    <TextBox Name="tb_ujszerzo" Margin="5"/>
+                    <TextBlock Text="Kiadás éve"/>
+                    <ComboBox Name="cb_ujev" Margin="5"/>
+                    <TextBlock Text="Oldalszám"/>
+                    <TextBox Name="tb_ujoldalszam" Margin="5"/>
+                    <TextBlock Text="Könyv ára"/>
+                    <TextBox Name="tb_ujar" Margin="5"/>
+                    <TextBlock Text="Könyv leírás"/>
+                    <TextBox Name="tb_ujleiras" Margin="5"/>
+                    <TextBlock Text="Kategória"/>
+                    <ComboBox Name="cb_kat" Margin="5"/>
+                    <StackPanel Orientation="Horizontal">
+                        <Button x:Name="BT_hozzaad" Content="Hozzáadás" Margin="5" Click="BT_hozzaad_Click" Width="150"/>
+                        <Button x:Name="BT_modositas" Content="Módosítás" Margin="5"  Width="150" Click="BT_modositas_Click"/>
+                        <Button x:Name="BT_torles" Content="Törlés" Margin="5"  Width="150" Click="BT_torles_Click"/>
+                    </StackPanel>
+                </StackPanel>
+                    <DataGrid  Grid.Row="1" Name="dg" Margin="5" SelectionChanged="dg_SelectionChanged"/>
+                </Grid>
+            </TabItem>
+
+        </TabControl>
+
+    </Grid>
+</Window>

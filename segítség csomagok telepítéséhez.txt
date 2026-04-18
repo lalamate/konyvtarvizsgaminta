@@ -1,0 +1,37 @@
+ ConsoleTableExt:
+-->projekt nevén egér jobb (Solution Explorer ablakban)
+-->Manage NuGet Packages...-->Browse keresőmezőbe beírni:ConsoleTableExt
+-->ConsoleTableExt csomag kiválasztása
+-->3.2.0-ás verzió kiválasztása
+-->Install
+-->using ConsoleTableExt;
+-------------------------------------------------------------------------------------------------
+NetworkHelper:
+NetworkHelper.dll letöltés
+https://github.com/vellt/Network_helper_Library/releases
+-->projekt nevén egér jobb (Solution Explorer ablakban)
+-->Add-->Reference...-->Browse fül-->Browse... gomb-->letöltött NetworkHelper.dll tallózása-->ok
+-->using NetworkHelper;
+-------------------------------------------------------------------------------------------------
+Adatok listába töltése adatbázisból (előkészületek:osztály létrehozása pl:Adatsor.cs,backend.js elkészítése,backend elindítása...)
+string url = "http://localhost:3000/LekerdezésNeve";
+List<Adatsor> adatok = Backend.GET(url).Send().As<List<Adatsor>>();
+-------------------------------------------------------------------------------------------------
+Adatok kiírása adatbázisba:
+Adatsor felvitel = new Adatsor
+{                            
+    nev = tbnev.Text,
+    tipus =cbtipus.SelectedValue.ToString(),
+    ar = ar,
+    stb...
+};
+string valasz = Backend.POST(url).Body(felvitel).Send().As<string>();//AB-ba ír
+File.AppendAllText(filepath, $"{tbnev.Text},{cbtipus.SelectedValue.ToString()},{ar},stb....}\n");//kiírás fájlba
+MessageBox.Show(valasz);//backend válaszának megjelenítése
+-------------------------------------------------------------------------------------------------
+backend mappában futtatni:
+npm init -y
+npm install mysql
+npm install express
+npm install cors
+npm install mysql

@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{479A99C8-F2FF-4EC2-9DCC-84AA45771FD1}|konyvtarWPF\\konyvtarWPF.csproj|c:\\users\\user\\downloads\\bl 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtargithub\\konyvtar\\konyvtarwpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{479A99C8-F2FF-4EC2-9DCC-84AA45771FD1}|konyvtarWPF\\konyvtarWPF.csproj|solutionrelative:konyvtarwpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{479A99C8-F2FF-4EC2-9DCC-84AA45771FD1}|konyvtarWPF\\konyvtarWPF.csproj|C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtarwpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{479A99C8-F2FF-4EC2-9DCC-84AA45771FD1}|konyvtarWPF\\konyvtarWPF.csproj|solutionrelative:konyvtarwpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB20C4D1-9E85-4695-A447-6124DB9271B5}|konyvtar\\konyvtar.csproj|C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB20C4D1-9E85-4695-A447-6124DB9271B5}|konyvtar\\konyvtar.csproj|solutionrelative:konyvtar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB20C4D1-9E85-4695-A447-6124DB9271B5}|konyvtar\\konyvtar.csproj|C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\konyvek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB20C4D1-9E85-4695-A447-6124DB9271B5}|konyvtar\\konyvtar.csproj|solutionrelative:konyvtar\\konyvek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB20C4D1-9E85-4695-A447-6124DB9271B5}|konyvtar\\konyvtar.csproj|C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\konyv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB20C4D1-9E85-4695-A447-6124DB9271B5}|konyvtar\\konyvtar.csproj|solutionrelative:konyvtar\\konyv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB20C4D1-9E85-4695-A447-6124DB9271B5}|konyvtar\\konyvtar.csproj|C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\kategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB20C4D1-9E85-4695-A447-6124DB9271B5}|konyvtar\\konyvtar.csproj|solutionrelative:konyvtar\\kategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtarWPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "konyvtarWPF\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtarWPF\\MainWindow.xaml",
+              "RelativeToolTip": "konyvtarWPF\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-16T05:39:13.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtarWPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "konyvtarWPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtarWPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "konyvtarWPF\\MainWindow.xaml.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAAAJMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:39:13.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Konyvek.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\Konyvek.cs",
+              "RelativeDocumentMoniker": "konyvtar\\Konyvek.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\Konyvek.cs",
+              "RelativeToolTip": "konyvtar\\Konyvek.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:23:25.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Konyv.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\Konyv.cs",
+              "RelativeDocumentMoniker": "konyvtar\\Konyv.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\Konyv.cs",
+              "RelativeToolTip": "konyvtar\\Konyv.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:22:30.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Kategoria.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\Kategoria.cs",
+              "RelativeDocumentMoniker": "konyvtar\\Kategoria.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\Kategoria.cs",
+              "RelativeToolTip": "konyvtar\\Kategoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:20:39.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\Program.cs",
+              "RelativeDocumentMoniker": "konyvtar\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BL 2025-26 \u00F3rai munk\u00E1k\\2.14.1 backend 2025-26\\konyvtarGithub\\konyvtar\\konyvtar\\Program.cs",
+              "RelativeToolTip": "konyvtar\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:19:12.526Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

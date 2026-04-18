@@ -1,0 +1,10 @@
+C:\Users\User\Downloads\BL 2025-26 órai munkák\2.14.1 backend 2025-26\könyvtár feladat\konyvtar\konyvtar\bin\Debug\konyvtar.exe.config
+C:\Users\User\Downloads\BL 2025-26 órai munkák\2.14.1 backend 2025-26\könyvtár feladat\konyvtar\konyvtar\bin\Debug\konyvtar.exe
+C:\Users\User\Downloads\BL 2025-26 órai munkák\2.14.1 backend 2025-26\könyvtár feladat\konyvtar\konyvtar\bin\Debug\konyvtar.pdb
+C:\Users\User\Downloads\BL 2025-26 órai munkák\2.14.1 backend 2025-26\könyvtár feladat\konyvtar\konyvtar\bin\Debug\ConsoleTableExt.dll
+C:\Users\User\Downloads\BL 2025-26 órai munkák\2.14.1 backend 2025-26\könyvtár feladat\konyvtar\konyvtar\bin\Debug\NetworkHelper.dll
+C:\Users\User\Downloads\BL 2025-26 órai munkák\2.14.1 backend 2025-26\könyvtár feladat\konyvtar\konyvtar\obj\Debug\konyvtar.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\BL 2025-26 órai munkák\2.14.1 backend 2025-26\könyvtár feladat\konyvtar\konyvtar\obj\Debug\konyvtar.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\BL 2025-26 órai munkák\2.14.1 backend 2025-26\könyvtár feladat\konyvtar\konyvtar\obj\Debug\konyvtar.csproj.Up2Date
+C:\Users\User\Downloads\BL 2025-26 órai munkák\2.14.1 backend 2025-26\könyvtár feladat\konyvtar\konyvtar\obj\Debug\konyvtar.exe
+C:\Users\User\Downloads\BL 2025-26 órai munkák\2.14.1 backend 2025-26\könyvtár feladat\konyvtar\konyvtar\obj\Debug\konyvtar.pdb
